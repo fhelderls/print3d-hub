@@ -1,36 +1,23 @@
-# 🖨️ Print3D Hub
+# Print3D Hub (protótipo inacabado)
 
-Plataforma de gestão end-to-end para lojistas de produtos impressos em 3D.
-Ciclo completo: Pesquisa → Criativo → Publicação → Notificação de Vendas.
+> **Status: em planejamento.** O projeto não foi concluído e não está em uso. O repositório tem um código inicial, ainda não validado.
 
-## Agentes de IA
+## A ideia
 
-| Agente | Função | Sprint |
-|--------|--------|--------|
-| ORION (coordenador) | Interpreta input e roteia para agentes | MVP |
-| SCOUT | Pesquisa e validação de produtos | Sprint 1 |
-| LENS | Análise visual de foto do produto | Sprint 1 |
-| COPY | Copywriting multi-canal | Sprint 1 |
-| PIXEL | Geração de criativos visuais | Sprint 2 |
-| SCHEDULER | Agendamento e publicação | Sprint 2 |
-| RADAR | Monitoramento de vendas em tempo real | Sprint 1 |
-| STOCK | Fila de produção + estoque de filamento | Sprint 1 |
-| ANALYST | Relatórios e métricas de performance | Sprint 3 |
+Plataforma para lojistas de produtos impressos em 3D, cobrindo pesquisa de produto, criação de anúncios e acompanhamento de pedidos com apoio de agentes de IA.
 
-## Setup
+## O que há no repositório
 
-```bash
-npm install
-cp .env.example .env.local   # preencher todas as variáveis
-# Executar lib/db/schema.sql no Supabase SQL Editor
-npm run dev
-```
+- Código inicial de seis agentes em `lib/agents/` (orion, scout, lens, copy, pixel, radar)
+- Telas iniciais de campanhas e de pedidos
+- Rota do agente coordenador e um webhook do Mercado Livre
+- Esquema inicial do banco em `lib/db/schema.sql`
 
-## Endpoint Principal
+## Apenas planejado
 
-`POST /api/agents/orion` — ponto de entrada único para todos os agentes.
+- Agentes de estoque, agendamento e relatórios
+- Integração com a Shopee
 
-## Webhooks
+## Stack prevista
 
-- `POST /api/webhooks/mercadolivre` — pedidos ML em tempo real
-- `POST /api/webhooks/shopee` — pedidos Shopee em tempo real
+Next.js, TypeScript e Supabase (PostgreSQL)
